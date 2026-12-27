@@ -1,6 +1,10 @@
 # Git-projet-Adm
+#include <stdio.h>
+#include <stdlib.h>
 
-    #include "medicament.h"
+int main()
+{
+#include "medicament.h"
 #include <stdio.h>
 #include <string.h>
 #include <ctype.h>
@@ -290,5 +294,7 @@ void medicament_afficher(const Medicament *m)
            m->stock,
            m->seuil,
            m->stock < m->seuil ? " !" : "");
+}
+    return 0;
 }
 

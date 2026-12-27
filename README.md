@@ -1,12 +1,5 @@
 # Git-projet-Adm
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
+
     #include "medicament.h"
 #include <stdio.h>
 #include <string.h>
@@ -298,5 +291,4 @@ void medicament_afficher(const Medicament *m)
            m->seuil,
            m->stock < m->seuil ? " !" : "");
 }
-</body>
-</html>
+

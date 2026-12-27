@@ -1,4 +1,3 @@
-# Git-projet-Adm
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -297,4 +296,5 @@ void medicament_afficher(const Medicament *m)
 }
     return 0;
 }
+
 
